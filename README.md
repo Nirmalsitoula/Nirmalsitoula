@@ -126,78 +126,25 @@ fun_fact: I turn coffee into code ☕➡️💻
 
 <br/>
 
-## 📊 GitHub Analytics
 
-<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nirmalsitoula&show_icons=true&theme=tokyonight&count_private=true&hide_border=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nirmalsitoula&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nirmalsitoula&theme=tokyonight&hide_border=true"/>
 
-</div>
 
-<div align="center">
 
-[![Nirmal's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Nirmalsitoula&theme=tokyo-night&hide_border=true)](https://github.com/Nirmalsitoula)
 
-</div>
 
-<br/>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Nirmalsitoula&theme=tokyonight&row=2&column=4&margin-w=15&margin-h=15"/>
-
-</div>
-
-<br/>
-
-## 🔥 Top Contributed Repositories
-
-<div align="center">
-
-![](https://github-contributor-stats.vercel.app/api?username=Nirmalsitoula&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-> Replace the placeholders below with your real project links, screenshots and one-line pitches — pinned repos with a clear README, live demo link, and screenshot are what recruiters click on first.
-
-<div align="center">
-
-| Project | Description | Tech Stack | Links |
-|---|---|---|---|
-| **Project One** | Short one-line pitch of what it does and the problem it solves | React · Node.js · MongoDB | [Live](#) · [Code](#) |
-| **Project Two** | Short one-line pitch of what it does and the problem it solves | Next.js · Express · PostgreSQL | [Live](#) · [Code](#) |
-| **Project Three** | Short one-line pitch of what it does and the problem it solves | React Native · Firebase | [Live](#) · [Code](#) |
-
-</div>
-
-<br/>
 
 ## ✍️ Dev Quote
 
 <div align="center">
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+"Its Seems Impossible Untils its Done
+                             -Nelson Mandela
 
 </div>
 
 <br/>
-
-## 👀 Profile Visitors
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Nirmalsitoula&style=for-the-badge&color=00C2FF"/>
-
-</div>
 
 <div align="center">
 ⭐ If you like my work, consider giving a star to my repositories!
